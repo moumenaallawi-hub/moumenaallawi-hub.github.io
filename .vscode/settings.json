@@ -1,0 +1,10 @@
+{
+  "code-runner.runInTerminal": true,
+  "java.debug.settings.showHex": false
+}
+{
+    "java.project.sourcePaths": [
+        "firstpage/src",
+        ""
+    ]
+}

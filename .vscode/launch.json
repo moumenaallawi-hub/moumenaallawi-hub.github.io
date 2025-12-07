@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "java",
+        "name": "mm",
+        "request": "launch",
+        "mainClass": "mm",
+        "projectName": "JAVA_4baea711"
+    },
+    {
+        "type": "java",
+        "name": "N",
+        "request": "launch",
+        "mainClass": "myproject.N",
+        "projectName": "JAVA_4baea711"
+    },
+    {
+        "type": "java",
+        "name": "test",
+        "request": "launch",
+        "mainClass": "test",
+        "projectName": "JAVA_4baea711"
+    },
+    {
+        "type": "java",
+        "name": "Launch NewClass (External Terminal)",
+        "request": "launch",
+        "mainClass": "NewClass",
+        "console": "externalTerminal"
+    }
+]
+}

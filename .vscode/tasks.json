@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compile and Run NewClass (External)",
+      "type": "shell",
+      "command": "Start-Process powershell -ArgumentList '-NoExit','-Command','javac NewClass.java; if ($LASTEXITCODE -eq 0) { java NewClass }'",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "panel": "shared",
+        "showReuseMessage": true
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    }
+  ]
+}
